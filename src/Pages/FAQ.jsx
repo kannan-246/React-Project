@@ -8,7 +8,7 @@ import MyFooter from '../Companents/Common_components/Footer'
 const FAQ = () => {
   return (
     <>
-    
+<p>hello world</p>
 <Nevbar />
 <MyFAQ />
 <MyFooter />
